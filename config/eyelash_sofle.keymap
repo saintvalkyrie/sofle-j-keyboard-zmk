@@ -97,7 +97,7 @@
 
         layer_2 {
             bindings = <
-&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 5  &bt BT_SEL 5    &mmv MOVE_UP     &bt BT_CLR  &bt BT_CLR_ALL  &trans      &trans     &trans      &trans
+&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_SEL 5    &mmv MOVE_UP     &bt BT_CLR  &bt BT_CLR_ALL  &trans      &trans     &trans      &trans
 &trans        &trans        &trans          &trans        &trans        &trans          &mmv MOVE_DOWN   &trans      &trans          &kp F11     &kp F12    &kp UNDER   &kp PLUS
 &trans        &out OUT_USB  &out OUT_BLE    &trans        &trans        &trans          &mmv MOVE_LEFT   &trans      &trans          &trans      &trans     &kp LBRC    &kp RBRC
 &trans        &trans        &trans          &trans        &trans        &trans          &mmv MOVE_RIGHT  &trans      &trans          &trans      &trans     &bootloader &trans
